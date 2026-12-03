@@ -2,7 +2,7 @@
   <img src="./assets/header.svg" alt="SmileyTom – Security · Home Assistant local · Self-Hosted · Label Studio" width="100%">
 </p>
 
-<h3 align="center">Hi, I'm Tom 👋 – I build local-first tools that run on <i>your</i> network, not someone else's cloud.</h3>
+<h3 align="center">Hi, I'm Tommy 👋</h3>
 
 <p align="center">
   <img src="https://img.shields.io/badge/home%20base-Karlsruhe-00e5ff?style=flat-square&labelColor=0a0f22" alt="Home base: Karlsruhe">
