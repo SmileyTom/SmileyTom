@@ -22,7 +22,7 @@
 
 | | Project | What it does |
 |---|---|---|
-| 🔐 | [**mail-analyzer**](https://github.com/SmileyTom/mail-analyzer) | Self-hosted mail client that shows who really sent a message – DKIM/SPF/DMARC/ARC, phishing checks, traffic-light view, encrypted backup |
+| 🔐 | [**mail-analyzer**](https://github.com/SmileyTom/mail-analyzer) | Self-hosted mail client that shows who really sent a message – DKIM/SPF/DMARC/ARC, phishing checks, traffic-light view – with OpenPGP and S/MIME, encrypted backup and Home Assistant sign-in |
 | 🏷️ | [**tommys-label-studio**](https://github.com/SmileyTom/tommys-label-studio) | Label designer with direct network printing for Brother PT-P900W/Wc |
 | 📹 | [**nvr-web-cameras**](https://github.com/SmileyTom/nvr-web-cameras) | Browser live view & archive search for SANNCE/JUAN NVRs and UniFi Protect – LAN-only |
 | 📟 | [**ha-walltablet**](https://github.com/SmileyTom/ha-walltablet) | Lightweight kiosk app for wall-mounted tablets – PHP, no Node server, no database |
